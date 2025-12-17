@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<store>
+  <motorbikes>
+    <motorbike id="XM001">
+      <name>Honda Air Blade 125</name>
+      <brand>Honda</brand>
+      <type>Scooter</type>
+      <year>2024</year>
+      <color>Đen</color>
+      <engine>125</engine>
+      <price>42000000</price>
+      <stock>5</stock>
+      <sold>2</sold>
+      <date_added>2024-11-01</date_added>
+      <last_sold_date>2024-11-20</last_sold_date>
+      <purchase_history>
+        <entry>
+          <date>2024-11-01</date>
+          <quantity>7</quantity>
+          <type>nhap</type>
+        </entry>
+      </purchase_history>
+      <sale_history>
+        <entry>
+          <date>2024-11-20</date>
+          <quantity>2</quantity>
+          <customer_name>Khách hàng 1</customer_name>
+        </entry>
+      </sale_history>
+    </motorbike>
+
+    <motorbike id="XM002">
+      <name>Yamaha Exciter 155</name>
+      <brand>Yamaha</brand>
+      <type>Underbone</type>
+      <year>2023</year>
+      <color>Xanh</color>
+      <engine>155</engine>
+      <price>48000000</price>
+      <stock>3</stock>
+      <sold>1</sold>
+      <date_added>2024-11-05</date_added>
+      <last_sold_date>2024-11-22</last_sold_date>
+      <purchase_history>
+        <entry>
+          <date>2024-11-05</date>
+          <quantity>4</quantity>
+          <type>nhap</type>
+        </entry>
+      </purchase_history>
+      <sale_history>
+        <entry>
+          <date>2024-11-22</date>
+          <quantity>1</quantity>
+          <customer_name>Khách hàng 2</customer_name>
+        </entry>
+      </sale_history>
+    </motorbike>
+  <motorbike id="XM003"><name>Vision</name><brand>Honda</brand><type>Sport</type><year>2025</year><color>Xanh đen</color><engine>110</engine><price>350000</price><stock>49</stock><sold>1</sold><date_added>2025-11-27</date_added><last_sold_date>2025-11-27</last_sold_date><image>XM_1764258228_692871b493946.png</image><purchase_history><entry><date>2025-11-27</date><quantity>1</quantity><type>nhap</type></entry></purchase_history><sale_history><entry><date>2025-11-27</date><quantity>1</quantity><customer_name>227480102058</customer_name><notes>bán cho khách vip</notes></entry></sale_history></motorbike></motorbikes>
+</store>
